@@ -21,3 +21,8 @@
 *** 
 
 ## Section 2 : Utilisation
+
+9. Cliquez sur la flèche en bas à droite de votre écran, puis laissez votre souris par-dessus l'icone de TightVNC (voir l'image ci-dessous).
+   Notez les nombres qui s'affiche alors.
+   >
+10. Communiquez ces nombres avec votre technicien. Il devrait alors 
