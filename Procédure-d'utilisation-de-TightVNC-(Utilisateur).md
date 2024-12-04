@@ -6,7 +6,7 @@
 1. Télécharger le logiciel Tight VNC en cliquant sur le lien suivant:
    > https://www.tightvnc.com/download/2.8.85/tightvnc-2.8.85-gpl-setup-64bit.msi
 2. Double-cliquez le logiciel pour commencer l'installation. Vous devriez voir le programme d'installation s'ouvrir.
-   > ![TightVNC Setup Wizard](Capture d’écran 2024-12-04 134032.png)
+   > ![TightVNC Setup Wizard](https://github.com/sbeaudet-montmorency/TP4-simon-beaudet/blob/main/Capture%20d%E2%80%99%C3%A9cran%202024-12-04%20134032.png)
    > Cliquez sur suivant
 3. Acceptez les termes de la licence, puis cliquez sur suivant
    >
